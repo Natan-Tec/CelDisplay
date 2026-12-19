@@ -1,0 +1,15 @@
+[package]
+name = "cel-display-host"
+version = "0.1.0"
+edition = "2021"
+description = "CelDisplay Linux host application"
+
+[dependencies]
+cel-display-core = { path = "../cel-display-core" }
+cel-display-video = { path = "../cel-display-video" }
+cel-display-network = { path = "../cel-display-network" }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+clap = { workspace = true }

@@ -1,0 +1,16 @@
+[package]
+name = "cel-display-video"
+version = "0.1.0"
+edition = "2021"
+description = "Video capture and encoding for CelDisplay"
+
+[dependencies]
+cel-display-core = { path = "../cel-display-core" }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+bytes = { workspace = true }
+parking_lot = { workspace = true }
+async-trait = "0.1"
+x11rb = { version = "0.11", features = ["shm"] }
+libc = "0.2"

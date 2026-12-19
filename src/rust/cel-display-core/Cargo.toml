@@ -1,0 +1,14 @@
+[package]
+name = "cel-display-core"
+version = "0.1.0"
+edition = "2021"
+description = "Core types and configuration for CelDisplay"
+
+[dependencies]
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+clap = { workspace = true }
+toml = "0.8"
